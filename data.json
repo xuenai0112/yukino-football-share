@@ -1,11 +1,11 @@
 {
   "format": "yukino-public-v1",
-  "release_id": "e9b65b5b-4c51-4a65-884c-fc8f1dc03254",
+  "release_id": "da014a34-f0a9-41d2-8e70-d267b0805861",
   "audience": "public",
   "title": "雪乃的足球研究室",
-  "generated_at": "2026-11-30T04:47:31.440Z",
+  "generated_at": "2026-11-30T04:50:39.937Z",
   "include_results": true,
-  "revision": "e9b65b5b-4c51-4a65-884c-fc8f1dc03254",
+  "revision": "da014a34-f0a9-41d2-8e70-d267b0805861",
   "latest_date": "2026-11-30",
   "batches": [
     {
@@ -299,8 +299,8 @@
             "main": "1-0",
             "backup": "1-1",
             "tail": "2-1",
-            "state": "pending",
-            "actual": null
+            "state": "settled",
+            "actual": "1-1"
           }
         ]
       },
@@ -339,8 +339,8 @@
             "main": "1-0",
             "backup": "1-1",
             "tail": "2-1",
-            "state": "pending",
-            "actual": null
+            "state": "settled",
+            "actual": "1-1"
           },
           {
             "rank": 3,
@@ -364,6 +364,161 @@
         "to": "2026-11-29",
         "types": {
           "exact": {
+            "n": 15,
+            "exact": {
+              "hits": 2,
+              "n": 15,
+              "percent": 13.33
+            },
+            "two": {
+              "hits": 4,
+              "n": 15,
+              "percent": 26.67
+            },
+            "three": {
+              "hits": 4,
+              "n": 15,
+              "percent": 26.67
+            },
+            "direction": {
+              "hits": 10,
+              "n": 15,
+              "percent": 66.67
+            },
+            "recommended_days": 5,
+            "complete_days": 5,
+            "pending_legs": 0,
+            "unverifiable_days": 0,
+            "combo_hits": 0,
+            "series": [
+              {
+                "date": "2026-11-23",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-24",
+                "n": 3,
+                "exact": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 3,
+                  "n": 3,
+                  "percent": 100
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-25",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "three": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "direction": {
+                  "hits": 2,
+                  "n": 3,
+                  "percent": 66.67
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-28",
+                "n": 3,
+                "exact": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 3,
+                  "n": 3,
+                  "percent": 100
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-29",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "pending": 0
+              }
+            ]
+          },
+          "research": {
             "n": 14,
             "exact": {
               "hits": 2,
@@ -371,14 +526,14 @@
               "percent": 14.29
             },
             "two": {
-              "hits": 3,
+              "hits": 5,
               "n": 14,
-              "percent": 21.43
+              "percent": 35.71
             },
             "three": {
-              "hits": 3,
+              "hits": 5,
               "n": 14,
-              "percent": 21.43
+              "percent": 35.71
             },
             "direction": {
               "hits": 10,
@@ -400,14 +555,14 @@
                   "percent": 0
                 },
                 "two": {
-                  "hits": 1,
+                  "hits": 2,
                   "n": 3,
-                  "percent": 33.33
+                  "percent": 66.67
                 },
                 "three": {
-                  "hits": 1,
+                  "hits": 2,
                   "n": 3,
-                  "percent": 33.33
+                  "percent": 66.67
                 },
                 "direction": {
                   "hits": 1,
@@ -500,14 +655,14 @@
                   "percent": 0
                 },
                 "two": {
-                  "hits": 0,
+                  "hits": 1,
                   "n": 2,
-                  "percent": 0
+                  "percent": 50
                 },
                 "three": {
-                  "hits": 0,
+                  "hits": 1,
                   "n": 2,
-                  "percent": 0
+                  "percent": 50
                 },
                 "direction": {
                   "hits": 1,
@@ -517,42 +672,173 @@
                 "pending": 1
               }
             ]
-          },
-          "research": {
-            "n": 13,
+          }
+        }
+      },
+      "30": {
+        "from": "2026-10-31",
+        "to": "2026-11-29",
+        "types": {
+          "exact": {
+            "n": 54,
             "exact": {
-              "hits": 2,
-              "n": 13,
-              "percent": 15.38
+              "hits": 9,
+              "n": 54,
+              "percent": 16.67
             },
             "two": {
-              "hits": 4,
-              "n": 13,
-              "percent": 30.77
+              "hits": 12,
+              "n": 54,
+              "percent": 22.22
             },
             "three": {
-              "hits": 4,
-              "n": 13,
-              "percent": 30.77
+              "hits": 17,
+              "n": 54,
+              "percent": 31.48
             },
             "direction": {
-              "hits": 10,
-              "n": 13,
-              "percent": 76.92
+              "hits": 35,
+              "n": 54,
+              "percent": 64.81
             },
-            "recommended_days": 5,
-            "complete_days": 4,
-            "pending_legs": 2,
+            "recommended_days": 19,
+            "complete_days": 18,
+            "pending_legs": 3,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
               {
-                "date": "2026-11-23",
+                "date": "2026-11-01",
                 "n": 3,
                 "exact": {
                   "hits": 0,
                   "n": 3,
                   "percent": 0
+                },
+                "two": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "three": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "direction": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-02",
+                "n": 3,
+                "exact": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 3,
+                  "n": 3,
+                  "percent": 100
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-03",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 3,
+                  "n": 3,
+                  "percent": 100
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-04",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "three": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "direction": {
+                  "hits": 3,
+                  "n": 3,
+                  "percent": 100
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-05",
+                "n": 3,
+                "exact": {
+                  "hits": 2,
+                  "n": 3,
+                  "percent": 66.67
+                },
+                "two": {
+                  "hits": 2,
+                  "n": 3,
+                  "percent": 66.67
+                },
+                "three": {
+                  "hits": 3,
+                  "n": 3,
+                  "percent": 100
+                },
+                "direction": {
+                  "hits": 2,
+                  "n": 3,
+                  "percent": 66.67
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-07",
+                "n": 3,
+                "exact": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
                 },
                 "two": {
                   "hits": 2,
@@ -563,6 +849,231 @@
                   "hits": 2,
                   "n": 3,
                   "percent": 66.67
+                },
+                "direction": {
+                  "hits": 2,
+                  "n": 3,
+                  "percent": 66.67
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-09",
+                "n": 0,
+                "exact": {
+                  "hits": 0,
+                  "n": 0,
+                  "percent": null
+                },
+                "two": {
+                  "hits": 0,
+                  "n": 0,
+                  "percent": null
+                },
+                "three": {
+                  "hits": 0,
+                  "n": 0,
+                  "percent": null
+                },
+                "direction": {
+                  "hits": 0,
+                  "n": 0,
+                  "percent": null
+                },
+                "pending": 3
+              },
+              {
+                "date": "2026-11-11",
+                "n": 3,
+                "exact": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 3,
+                  "n": 3,
+                  "percent": 100
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-14",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "three": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "direction": {
+                  "hits": 2,
+                  "n": 3,
+                  "percent": 66.67
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-18",
+                "n": 3,
+                "exact": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 3,
+                  "n": 3,
+                  "percent": 100
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-19",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "three": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "direction": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-20",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "three": {
+                  "hits": 2,
+                  "n": 3,
+                  "percent": 66.67
+                },
+                "direction": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-21",
+                "n": 3,
+                "exact": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 2,
+                  "n": 3,
+                  "percent": 66.67
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-22",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "direction": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "pending": 0
+              },
+              {
+                "date": "2026-11-23",
+                "n": 3,
+                "exact": {
+                  "hits": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
                 },
                 "direction": {
                   "hits": 1,
@@ -648,43 +1159,37 @@
               },
               {
                 "date": "2026-11-29",
-                "n": 1,
+                "n": 3,
                 "exact": {
                   "hits": 0,
-                  "n": 1,
+                  "n": 3,
                   "percent": 0
                 },
                 "two": {
-                  "hits": 0,
-                  "n": 1,
-                  "percent": 0
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
                 },
                 "three": {
-                  "hits": 0,
-                  "n": 1,
-                  "percent": 0
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
                 },
                 "direction": {
                   "hits": 1,
-                  "n": 1,
-                  "percent": 100
+                  "n": 3,
+                  "percent": 33.33
                 },
-                "pending": 2
+                "pending": 0
               }
             ]
-          }
-        }
-      },
-      "30": {
-        "from": "2026-10-31",
-        "to": "2026-11-29",
-        "types": {
-          "exact": {
+          },
+          "research": {
             "n": 53,
             "exact": {
-              "hits": 9,
+              "hits": 7,
               "n": 53,
-              "percent": 16.98
+              "percent": 13.21
             },
             "two": {
               "hits": 11,
@@ -697,9 +1202,9 @@
               "percent": 30.19
             },
             "direction": {
-              "hits": 35,
+              "hits": 32,
               "n": 53,
-              "percent": 66.04
+              "percent": 60.38
             },
             "recommended_days": 19,
             "complete_days": 17,
@@ -736,24 +1241,24 @@
                 "date": "2026-11-02",
                 "n": 3,
                 "exact": {
-                  "hits": 1,
+                  "hits": 0,
                   "n": 3,
-                  "percent": 33.33
+                  "percent": 0
                 },
                 "two": {
-                  "hits": 1,
+                  "hits": 0,
                   "n": 3,
-                  "percent": 33.33
+                  "percent": 0
                 },
                 "three": {
-                  "hits": 1,
+                  "hits": 0,
                   "n": 3,
-                  "percent": 33.33
+                  "percent": 0
                 },
                 "direction": {
-                  "hits": 3,
+                  "hits": 2,
                   "n": 3,
-                  "percent": 100
+                  "percent": 66.67
                 },
                 "pending": 0
               },
@@ -811,19 +1316,19 @@
                 "date": "2026-11-05",
                 "n": 3,
                 "exact": {
-                  "hits": 2,
+                  "hits": 1,
                   "n": 3,
-                  "percent": 66.67
+                  "percent": 33.33
                 },
                 "two": {
+                  "hits": 1,
+                  "n": 3,
+                  "percent": 33.33
+                },
+                "three": {
                   "hits": 2,
                   "n": 3,
                   "percent": 66.67
-                },
-                "three": {
-                  "hits": 3,
-                  "n": 3,
-                  "percent": 100
                 },
                 "direction": {
                   "hits": 2,
@@ -901,9 +1406,9 @@
                   "percent": 33.33
                 },
                 "direction": {
-                  "hits": 3,
+                  "hits": 2,
                   "n": 3,
-                  "percent": 100
+                  "percent": 66.67
                 },
                 "pending": 0
               },
@@ -1051,9 +1556,9 @@
                   "percent": 33.33
                 },
                 "direction": {
-                  "hits": 1,
+                  "hits": 0,
                   "n": 3,
-                  "percent": 33.33
+                  "percent": 0
                 },
                 "pending": 0
               },
@@ -1066,14 +1571,14 @@
                   "percent": 0
                 },
                 "two": {
-                  "hits": 1,
+                  "hits": 2,
                   "n": 3,
-                  "percent": 33.33
+                  "percent": 66.67
                 },
                 "three": {
-                  "hits": 1,
+                  "hits": 2,
                   "n": 3,
-                  "percent": 33.33
+                  "percent": 66.67
                 },
                 "direction": {
                   "hits": 1,
@@ -1166,14 +1671,14 @@
                   "percent": 0
                 },
                 "two": {
-                  "hits": 0,
+                  "hits": 1,
                   "n": 2,
-                  "percent": 0
+                  "percent": 50
                 },
                 "three": {
-                  "hits": 0,
+                  "hits": 1,
                   "n": 2,
-                  "percent": 0
+                  "percent": 50
                 },
                 "direction": {
                   "hits": 1,
@@ -1181,511 +1686,6 @@
                   "percent": 50
                 },
                 "pending": 1
-              }
-            ]
-          },
-          "research": {
-            "n": 52,
-            "exact": {
-              "hits": 7,
-              "n": 52,
-              "percent": 13.46
-            },
-            "two": {
-              "hits": 10,
-              "n": 52,
-              "percent": 19.23
-            },
-            "three": {
-              "hits": 15,
-              "n": 52,
-              "percent": 28.85
-            },
-            "direction": {
-              "hits": 32,
-              "n": 52,
-              "percent": 61.54
-            },
-            "recommended_days": 19,
-            "complete_days": 17,
-            "pending_legs": 5,
-            "unverifiable_days": 0,
-            "combo_hits": 0,
-            "series": [
-              {
-                "date": "2026-11-01",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "direction": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-02",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "direction": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-03",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "direction": {
-                  "hits": 3,
-                  "n": 3,
-                  "percent": 100
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-04",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "direction": {
-                  "hits": 3,
-                  "n": 3,
-                  "percent": 100
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-05",
-                "n": 3,
-                "exact": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "two": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "three": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "direction": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-07",
-                "n": 3,
-                "exact": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "two": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "three": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "direction": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-09",
-                "n": 0,
-                "exact": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
-                },
-                "three": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
-                },
-                "direction": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
-                },
-                "pending": 3
-              },
-              {
-                "date": "2026-11-11",
-                "n": 3,
-                "exact": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "two": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "three": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "direction": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-14",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "direction": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-18",
-                "n": 3,
-                "exact": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "two": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "three": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "direction": {
-                  "hits": 3,
-                  "n": 3,
-                  "percent": 100
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-19",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "direction": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-20",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "direction": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-21",
-                "n": 3,
-                "exact": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "two": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "three": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "direction": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-22",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "direction": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-23",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "three": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "direction": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-24",
-                "n": 3,
-                "exact": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "two": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "three": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "direction": {
-                  "hits": 3,
-                  "n": 3,
-                  "percent": 100
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-25",
-                "n": 3,
-                "exact": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 0,
-                  "n": 3,
-                  "percent": 0
-                },
-                "direction": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-28",
-                "n": 3,
-                "exact": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "two": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "three": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "direction": {
-                  "hits": 3,
-                  "n": 3,
-                  "percent": 100
-                },
-                "pending": 0
-              },
-              {
-                "date": "2026-11-29",
-                "n": 1,
-                "exact": {
-                  "hits": 0,
-                  "n": 1,
-                  "percent": 0
-                },
-                "two": {
-                  "hits": 0,
-                  "n": 1,
-                  "percent": 0
-                },
-                "three": {
-                  "hits": 0,
-                  "n": 1,
-                  "percent": 0
-                },
-                "direction": {
-                  "hits": 1,
-                  "n": 1,
-                  "percent": 100
-                },
-                "pending": 2
               }
             ]
           }
