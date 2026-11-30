@@ -1,11 +1,11 @@
 {
   "format": "yukino-public-v1",
-  "release_id": "9dd0bf94-b65d-4cde-97b8-60076c01c502",
+  "release_id": "66c2d2c3-33f8-4e09-a083-ff02c1cf246e",
   "audience": "public",
   "title": "雪乃的足球研究室",
-  "generated_at": "2026-11-29T16:00:26.222Z",
+  "generated_at": "2026-11-30T02:05:23.426Z",
   "include_results": true,
-  "revision": "9dd0bf94-b65d-4cde-97b8-60076c01c502",
+  "revision": "66c2d2c3-33f8-4e09-a083-ff02c1cf246e",
   "latest_date": "2026-11-29",
   "batches": [
     {
@@ -419,10 +419,10 @@
           "missing_topics": [
             "squad"
           ],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
+          "result": "3-2",
+          "result_status": "settled",
+          "two_hit": false,
+          "three_hit": false,
           "index": 0,
           "frozen_at": "2026-11-29T06:04:51.146Z",
           "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
