@@ -1,11 +1,11 @@
 {
   "format": "yukino-public-v1",
-  "release_id": "0dc98b73-09de-4108-9c1e-a8d4558c89a4",
+  "release_id": "9bb6761b-f26e-4312-b681-94628435860f",
   "audience": "public",
   "title": "雪乃的足球研究室",
-  "generated_at": "2026-12-13T05:50:46.647Z",
+  "generated_at": "2026-12-13T06:19:05.963Z",
   "include_results": true,
-  "revision": "0dc98b73-09de-4108-9c1e-a8d4558c89a4",
+  "revision": "9bb6761b-f26e-4312-b681-94628435860f",
   "latest_date": "2026-12-13",
   "batches": [
     {
@@ -726,8 +726,8 @@
             "main": "2-1",
             "backup": "2-2",
             "tail": "1-2",
-            "state": "pending",
-            "actual": null
+            "state": "settled",
+            "actual": "1-4"
           }
         ]
       },
@@ -791,30 +791,30 @@
         "to": "2026-12-12",
         "types": {
           "exact": {
-            "n": 20,
+            "n": 21,
             "exact": {
               "hits": 1,
-              "n": 20,
-              "percent": 5
+              "n": 21,
+              "percent": 4.76
             },
             "two": {
               "hits": 2,
-              "n": 20,
-              "percent": 10
+              "n": 21,
+              "percent": 9.52
             },
             "three": {
               "hits": 4,
-              "n": 20,
-              "percent": 20
+              "n": 21,
+              "percent": 19.05
             },
             "direction": {
               "hits": 8,
-              "n": 20,
-              "percent": 40
+              "n": 21,
+              "percent": 38.1
             },
             "recommended_days": 7,
-            "complete_days": 6,
-            "pending_legs": 1,
+            "complete_days": 7,
+            "pending_legs": 0,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
@@ -970,28 +970,28 @@
               },
               {
                 "date": "2026-12-12",
-                "n": 2,
+                "n": 3,
                 "exact": {
                   "hits": 0,
-                  "n": 2,
+                  "n": 3,
                   "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 2,
+                  "n": 3,
                   "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 2,
+                  "n": 3,
                   "percent": 0
                 },
                 "direction": {
                   "hits": 0,
-                  "n": 2,
+                  "n": 3,
                   "percent": 0
                 },
-                "pending": 1
+                "pending": 0
               }
             ]
           },
@@ -1207,30 +1207,30 @@
         "to": "2026-12-12",
         "types": {
           "exact": {
-            "n": 71,
+            "n": 72,
             "exact": {
               "hits": 6,
-              "n": 71,
-              "percent": 8.45
+              "n": 72,
+              "percent": 8.33
             },
             "two": {
               "hits": 13,
-              "n": 71,
-              "percent": 18.31
+              "n": 72,
+              "percent": 18.06
             },
             "three": {
               "hits": 19,
-              "n": 71,
-              "percent": 26.76
+              "n": 72,
+              "percent": 26.39
             },
             "direction": {
               "hits": 36,
-              "n": 71,
-              "percent": 50.7
+              "n": 72,
+              "percent": 50
             },
             "recommended_days": 24,
-            "complete_days": 23,
-            "pending_legs": 1,
+            "complete_days": 24,
+            "pending_legs": 0,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
@@ -1811,28 +1811,28 @@
               },
               {
                 "date": "2026-12-12",
-                "n": 2,
+                "n": 3,
                 "exact": {
                   "hits": 0,
-                  "n": 2,
+                  "n": 3,
                   "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 2,
+                  "n": 3,
                   "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 2,
+                  "n": 3,
                   "percent": 0
                 },
                 "direction": {
                   "hits": 0,
-                  "n": 2,
+                  "n": 3,
                   "percent": 0
                 },
-                "pending": 1
+                "pending": 0
               }
             ]
           },
