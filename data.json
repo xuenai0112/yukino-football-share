@@ -1,11 +1,11 @@
 {
   "format": "yukino-public-v1",
-  "release_id": "058b20b1-5d78-42ae-9fb9-204121a4aed8",
+  "release_id": "30a11bb9-a05e-48aa-aa09-23583660922d",
   "audience": "public",
   "title": "雪乃的足球研究室",
-  "generated_at": "2026-12-15T11:18:56.686Z",
+  "generated_at": "2026-12-15T16:00:43.109Z",
   "include_results": true,
-  "revision": "058b20b1-5d78-42ae-9fb9-204121a4aed8",
+  "revision": "30a11bb9-a05e-48aa-aa09-23583660922d",
   "latest_date": "2026-12-15",
   "batches": [
     {
@@ -72,173 +72,68 @@
   ],
   "top3_performance": {
     "format": "sealed-top3-performance-v1",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "days": [
       {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "kind": "exact",
-        "status": "verified",
-        "reason": null,
-        "freeze_hash": "ffeee16ab0d3893bf77343f2c13e84fc9265e31202fd319d7da8c346f55a8b66",
-        "frozen_at": "2026-12-14T04:11:14.686Z",
-        "selected_at": "2026-12-14T04:11:14.686Z",
-        "selected_time_basis": "independent_recommendation_seal",
-        "selector": "cross_batch_sealed_v1",
+        "status": "absent",
+        "reason": "封存时未设置完整TOP3",
+        "freeze_hash": "78c3a7aa7f75a536adc94bde61ed757cb9f39ecc422bc7c648b8f2b514adc408",
+        "frozen_at": "2026-12-15T04:11:01.055Z",
+        "selected_at": null,
+        "selected_time_basis": "present_no_later_than_freeze",
+        "selector": "legacy_sealed",
         "rank_basis": "stored_order_not_confidence",
-        "rows": [
-          {
-            "rank": 1,
-            "number": "2043443",
-            "key": "[\"2043443\",\"福伦丹\",\"埃因霍温FC\",\"2026-12-14T19:00:00.000Z\"]",
-            "home": "福伦丹",
-            "away": "埃因霍温FC",
-            "kickoff": "2026-12-14T19:00:00.000Z",
-            "main": "2-1",
-            "backup": "2-2",
-            "tail": "3-1",
-            "state": "settled",
-            "actual": "4-0"
-          },
-          {
-            "rank": 2,
-            "number": "2043445",
-            "key": "[\"2043445\",\"索肖\",\"蒙彼利埃\",\"2026-12-14T19:45:00.000Z\"]",
-            "home": "索肖",
-            "away": "蒙彼利埃",
-            "kickoff": "2026-12-14T19:45:00.000Z",
-            "main": "1-2",
-            "backup": "0-1",
-            "tail": "1-1",
-            "state": "settled",
-            "actual": "0-0"
-          },
-          {
-            "rank": 3,
-            "number": "2043447",
-            "key": "[\"2043447\",\"西班牙人\",\"维戈塞尔塔\",\"2026-12-14T20:00:00.000Z\"]",
-            "home": "西班牙人",
-            "away": "维戈塞尔塔",
-            "kickoff": "2026-12-14T20:00:00.000Z",
-            "main": "1-0",
-            "backup": "1-1",
-            "tail": "2-1",
-            "state": "settled",
-            "actual": "1-1"
-          }
-        ]
+        "rows": []
       },
       {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "kind": "research",
-        "status": "verified",
-        "reason": null,
-        "freeze_hash": "ffeee16ab0d3893bf77343f2c13e84fc9265e31202fd319d7da8c346f55a8b66",
-        "frozen_at": "2026-12-14T04:11:14.686Z",
-        "selected_at": "2026-12-14T04:11:14.686Z",
-        "selected_time_basis": "independent_recommendation_seal",
-        "selector": "cross_batch_sealed_v1",
+        "status": "absent",
+        "reason": "封存时未设置完整TOP3",
+        "freeze_hash": "78c3a7aa7f75a536adc94bde61ed757cb9f39ecc422bc7c648b8f2b514adc408",
+        "frozen_at": "2026-12-15T04:11:01.055Z",
+        "selected_at": null,
+        "selected_time_basis": "present_no_later_than_freeze",
+        "selector": "legacy_sealed",
         "rank_basis": "stored_order_not_confidence",
-        "rows": [
-          {
-            "rank": 1,
-            "number": "2043443",
-            "key": "[\"2043443\",\"福伦丹\",\"埃因霍温FC\",\"2026-12-14T19:00:00.000Z\"]",
-            "home": "福伦丹",
-            "away": "埃因霍温FC",
-            "kickoff": "2026-12-14T19:00:00.000Z",
-            "main": "2-1",
-            "backup": "2-2",
-            "tail": "3-1",
-            "state": "settled",
-            "actual": "4-0"
-          },
-          {
-            "rank": 2,
-            "number": "2043445",
-            "key": "[\"2043445\",\"索肖\",\"蒙彼利埃\",\"2026-12-14T19:45:00.000Z\"]",
-            "home": "索肖",
-            "away": "蒙彼利埃",
-            "kickoff": "2026-12-14T19:45:00.000Z",
-            "main": "1-2",
-            "backup": "0-1",
-            "tail": "1-1",
-            "state": "settled",
-            "actual": "0-0"
-          },
-          {
-            "rank": 3,
-            "number": "2043447",
-            "key": "[\"2043447\",\"西班牙人\",\"维戈塞尔塔\",\"2026-12-14T20:00:00.000Z\"]",
-            "home": "西班牙人",
-            "away": "维戈塞尔塔",
-            "kickoff": "2026-12-14T20:00:00.000Z",
-            "main": "1-0",
-            "backup": "1-1",
-            "tail": "2-1",
-            "state": "settled",
-            "actual": "1-1"
-          }
-        ]
+        "rows": []
       }
     ],
     "windows": {
       "7": {
-        "from": "2026-12-08",
-        "to": "2026-12-14",
+        "from": "2026-12-09",
+        "to": "2026-12-15",
         "types": {
           "exact": {
-            "n": 21,
+            "n": 18,
             "exact": {
-              "hits": 1,
-              "n": 21,
-              "percent": 4.76
+              "hits": 0,
+              "n": 18,
+              "percent": 0
             },
             "two": {
-              "hits": 3,
-              "n": 21,
-              "percent": 14.29
+              "hits": 2,
+              "n": 18,
+              "percent": 11.11
             },
             "three": {
-              "hits": 5,
-              "n": 21,
-              "percent": 23.81
+              "hits": 4,
+              "n": 18,
+              "percent": 22.22
             },
             "direction": {
-              "hits": 6,
-              "n": 21,
-              "percent": 28.57
+              "hits": 3,
+              "n": 18,
+              "percent": 16.67
             },
-            "recommended_days": 7,
-            "complete_days": 7,
+            "recommended_days": 6,
+            "complete_days": 6,
             "pending_legs": 0,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
-              {
-                "date": "2026-12-08",
-                "n": 3,
-                "exact": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "two": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "three": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "direction": {
-                  "hits": 3,
-                  "n": 3,
-                  "percent": 100
-                },
-                "pending": 0
-              },
               {
                 "date": "2026-12-09",
                 "n": 3,
@@ -392,58 +287,33 @@
             ]
           },
           "research": {
-            "n": 21,
+            "n": 18,
             "exact": {
-              "hits": 1,
-              "n": 21,
-              "percent": 4.76
+              "hits": 0,
+              "n": 18,
+              "percent": 0
             },
             "two": {
-              "hits": 3,
-              "n": 21,
-              "percent": 14.29
+              "hits": 2,
+              "n": 18,
+              "percent": 11.11
             },
             "three": {
-              "hits": 5,
-              "n": 21,
-              "percent": 23.81
+              "hits": 4,
+              "n": 18,
+              "percent": 22.22
             },
             "direction": {
-              "hits": 8,
-              "n": 21,
-              "percent": 38.1
+              "hits": 6,
+              "n": 18,
+              "percent": 33.33
             },
-            "recommended_days": 7,
-            "complete_days": 7,
+            "recommended_days": 6,
+            "complete_days": 6,
             "pending_legs": 0,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
-              {
-                "date": "2026-12-08",
-                "n": 3,
-                "exact": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "two": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "three": {
-                  "hits": 1,
-                  "n": 3,
-                  "percent": 33.33
-                },
-                "direction": {
-                  "hits": 2,
-                  "n": 3,
-                  "percent": 66.67
-                },
-                "pending": 0
-              },
               {
                 "date": "2026-12-09",
                 "n": 3,
@@ -599,8 +469,8 @@
         }
       },
       "30": {
-        "from": "2026-11-15",
-        "to": "2026-12-14",
+        "from": "2026-11-16",
+        "to": "2026-12-15",
         "types": {
           "exact": {
             "n": 75,
