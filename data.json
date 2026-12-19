@@ -1,11 +1,11 @@
 {
   "format": "yukino-public-v1",
-  "release_id": "7f687e08-f1af-46a8-a221-056f911f228c",
+  "release_id": "63d98034-8d02-49cd-a425-cb0a9762702d",
   "audience": "public",
   "title": "雪乃的足球研究室",
-  "generated_at": "2026-12-18T16:01:07.945Z",
+  "generated_at": "2026-12-19T01:18:52.929Z",
   "include_results": true,
-  "revision": "7f687e08-f1af-46a8-a221-056f911f228c",
+  "revision": "63d98034-8d02-49cd-a425-cb0a9762702d",
   "latest_date": "2026-12-18",
   "batches": [
     {
@@ -139,10 +139,10 @@
           "excluded": false,
           "quality_tier": "A",
           "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
+          "result": "2-0",
+          "result_status": "settled",
+          "two_hit": false,
+          "three_hit": false,
           "index": 0,
           "frozen_at": "2026-12-18T04:36:31.631Z",
           "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
@@ -344,8 +344,8 @@
             "main": "3-0",
             "backup": "4-1",
             "tail": "2-1",
-            "state": "pending",
-            "actual": null
+            "state": "settled",
+            "actual": "2-0"
           },
           {
             "rank": 3,
@@ -397,8 +397,8 @@
             "main": "3-0",
             "backup": "4-1",
             "tail": "2-1",
-            "state": "pending",
-            "actual": null
+            "state": "settled",
+            "actual": "2-0"
           },
           {
             "rank": 3,
@@ -422,30 +422,30 @@
         "to": "2026-12-18",
         "types": {
           "exact": {
-            "n": 15,
+            "n": 16,
             "exact": {
               "hits": 0,
-              "n": 15,
+              "n": 16,
               "percent": 0
             },
             "two": {
               "hits": 2,
-              "n": 15,
-              "percent": 13.33
+              "n": 16,
+              "percent": 12.5
             },
             "three": {
               "hits": 5,
-              "n": 15,
-              "percent": 33.33
+              "n": 16,
+              "percent": 31.25
             },
             "direction": {
-              "hits": 5,
-              "n": 15,
-              "percent": 33.33
+              "hits": 6,
+              "n": 16,
+              "percent": 37.5
             },
             "recommended_days": 6,
             "complete_days": 5,
-            "pending_legs": 3,
+            "pending_legs": 2,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
@@ -576,56 +576,56 @@
               },
               {
                 "date": "2026-12-18",
-                "n": 0,
+                "n": 1,
                 "exact": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "direction": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "hits": 1,
+                  "n": 1,
+                  "percent": 100
                 },
-                "pending": 3
+                "pending": 2
               }
             ]
           },
           "research": {
-            "n": 15,
+            "n": 16,
             "exact": {
               "hits": 0,
-              "n": 15,
+              "n": 16,
               "percent": 0
             },
             "two": {
               "hits": 2,
-              "n": 15,
-              "percent": 13.33
+              "n": 16,
+              "percent": 12.5
             },
             "three": {
               "hits": 6,
-              "n": 15,
-              "percent": 40
+              "n": 16,
+              "percent": 37.5
             },
             "direction": {
-              "hits": 6,
-              "n": 15,
-              "percent": 40
+              "hits": 7,
+              "n": 16,
+              "percent": 43.75
             },
             "recommended_days": 6,
             "complete_days": 5,
-            "pending_legs": 3,
+            "pending_legs": 2,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
@@ -756,28 +756,28 @@
               },
               {
                 "date": "2026-12-18",
-                "n": 0,
+                "n": 1,
                 "exact": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "direction": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "hits": 1,
+                  "n": 1,
+                  "percent": 100
                 },
-                "pending": 3
+                "pending": 2
               }
             ]
           }
@@ -788,30 +788,30 @@
         "to": "2026-12-18",
         "types": {
           "exact": {
-            "n": 78,
+            "n": 79,
             "exact": {
               "hits": 5,
-              "n": 78,
-              "percent": 6.41
+              "n": 79,
+              "percent": 6.33
             },
             "two": {
               "hits": 14,
-              "n": 78,
-              "percent": 17.95
+              "n": 79,
+              "percent": 17.72
             },
             "three": {
               "hits": 23,
-              "n": 78,
-              "percent": 29.49
+              "n": 79,
+              "percent": 29.11
             },
             "direction": {
-              "hits": 36,
-              "n": 78,
-              "percent": 46.15
+              "hits": 37,
+              "n": 79,
+              "percent": 46.84
             },
             "recommended_days": 27,
             "complete_days": 26,
-            "pending_legs": 3,
+            "pending_legs": 2,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
@@ -1467,56 +1467,56 @@
               },
               {
                 "date": "2026-12-18",
-                "n": 0,
+                "n": 1,
                 "exact": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "direction": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "hits": 1,
+                  "n": 1,
+                  "percent": 100
                 },
-                "pending": 3
+                "pending": 2
               }
             ]
           },
           "research": {
-            "n": 78,
+            "n": 79,
             "exact": {
               "hits": 5,
-              "n": 78,
-              "percent": 6.41
+              "n": 79,
+              "percent": 6.33
             },
             "two": {
               "hits": 15,
-              "n": 78,
-              "percent": 19.23
+              "n": 79,
+              "percent": 18.99
             },
             "three": {
               "hits": 24,
-              "n": 78,
-              "percent": 30.77
+              "n": 79,
+              "percent": 30.38
             },
             "direction": {
-              "hits": 34,
-              "n": 78,
-              "percent": 43.59
+              "hits": 35,
+              "n": 79,
+              "percent": 44.3
             },
             "recommended_days": 27,
             "complete_days": 26,
-            "pending_legs": 3,
+            "pending_legs": 2,
             "unverifiable_days": 0,
             "combo_hits": 1,
             "series": [
@@ -2172,28 +2172,28 @@
               },
               {
                 "date": "2026-12-18",
-                "n": 0,
+                "n": 1,
                 "exact": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "direction": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "hits": 1,
+                  "n": 1,
+                  "percent": 100
                 },
-                "pending": 3
+                "pending": 2
               }
             ]
           }
