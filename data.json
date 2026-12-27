@@ -1,69 +1,71 @@
 {
   "format": "yukino-public-v1",
-  "release_id": "8cd56c60-9f31-40cb-8d03-4b3eb704b799",
+  "release_id": "f0b1cab2-5280-4b8f-9f54-109d389050fb",
   "audience": "public",
   "title": "雪乃的足球研究室",
-  "generated_at": "2026-12-27T03:19:11.698Z",
+  "generated_at": "2026-12-27T04:23:02.971Z",
   "include_results": true,
-  "revision": "8cd56c60-9f31-40cb-8d03-4b3eb704b799",
-  "latest_date": "2026-12-26",
+  "revision": "f0b1cab2-5280-4b8f-9f54-109d389050fb",
+  "latest_date": "2026-12-27",
   "batches": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "mode": "prematch",
       "model_version": "v4.51",
-      "frozen_at": "2026-12-26T04:51:26.320Z",
+      "frozen_at": "2026-12-27T04:21:39.210Z",
       "fixtures": [
         {
-          "number": "2043681",
-          "home": "西悉尼漫步者",
-          "away": "纽卡斯尔喷气机",
+          "number": "2043698",
+          "home": "墨尔本城",
+          "away": "奥克兰FC",
           "league": "澳大利亚超级联赛",
-          "kickoff": "2026-12-26T08:40:00.000Z",
-          "main": "2-0",
+          "kickoff": "2026-12-27T07:00:00.000Z",
+          "main": "2-1",
           "backup": "1-1",
-          "tail": "2-1",
+          "tail": "1-2",
           "excluded": false,
           "quality_tier": "B",
           "missing_topics": [
             "squad"
           ],
-          "result": "4-2",
-          "result_status": "settled",
-          "two_hit": false,
-          "three_hit": false,
+          "result": null,
+          "result_status": "hidden",
+          "two_hit": null,
+          "three_hit": null,
           "index": 0,
-          "frozen_at": "2026-12-26T04:50:09.195Z",
+          "frozen_at": "2026-12-27T04:21:38.844Z",
           "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
           "risk": "资料有限，缺项可能影响判断；请谨慎参考。"
         },
         {
-          "number": "2043682",
-          "home": "阿斯顿维拉",
-          "away": "利兹联",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T12:30:00.000Z",
-          "main": "2-1",
+          "number": "2043699",
+          "home": "阿德莱德联",
+          "away": "中央海岸水手",
+          "league": "澳大利亚超级联赛",
+          "kickoff": "2026-12-27T09:00:00.000Z",
+          "main": "1-0",
           "backup": "1-1",
           "tail": "1-2",
           "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
+          "quality_tier": "B",
+          "missing_topics": [
+            "squad"
+          ],
           "result": null,
           "result_status": "hidden",
           "two_hit": null,
           "three_hit": null,
           "index": 0,
-          "frozen_at": "2026-12-26T04:50:09.343Z",
+          "frozen_at": "2026-12-27T04:21:38.932Z",
           "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
+          "risk": "资料有限，缺项可能影响判断；请谨慎参考。"
         },
         {
-          "number": "2043683",
-          "home": "谢菲尔德联",
-          "away": "米德尔斯堡",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T12:30:00.000Z",
+          "number": "2043700",
+          "home": "考文垂",
+          "away": "切尔西",
+          "league": "英格兰超级联赛",
+          "kickoff": "2026-12-27T14:00:00.000Z",
           "main": "1-2",
           "backup": "1-1",
           "tail": "2-1",
@@ -75,205 +77,39 @@
           "two_hit": null,
           "three_hit": null,
           "index": 0,
-          "frozen_at": "2026-12-26T04:50:09.450Z",
+          "frozen_at": "2026-12-27T04:21:38.999Z",
           "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
           "risk": "比赛存在随机性，比分仅供研究参考。"
         },
         {
-          "number": "2043684",
-          "home": "博尔顿",
-          "away": "伯恩利",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T12:30:00.000Z",
-          "main": "2-1",
-          "backup": "1-1",
-          "tail": "1-2",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:50:09.567Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043685",
-          "home": "埃弗顿",
-          "away": "桑德兰",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "main": "1-0",
-          "backup": "1-1",
-          "tail": "2-1",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:50:09.689Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043686",
-          "home": "托特纳姆热刺",
-          "away": "伯恩茅斯",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
+          "number": "2043701",
+          "home": "圣克拉拉",
+          "away": "阿马多拉",
+          "league": "葡萄牙超级联赛",
+          "kickoff": "2026-12-27T15:30:00.000Z",
           "main": "2-1",
           "backup": "1-1",
           "tail": "1-0",
           "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
+          "quality_tier": "B",
+          "missing_topics": [
+            "squad"
+          ],
           "result": null,
           "result_status": "hidden",
           "two_hit": null,
           "three_hit": null,
           "index": 0,
-          "frozen_at": "2026-12-26T04:50:22.287Z",
+          "frozen_at": "2026-12-27T04:21:39.066Z",
           "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
+          "risk": "资料有限，缺项可能影响判断；请谨慎参考。"
         },
         {
-          "number": "2043687",
-          "home": "伊普斯维奇",
-          "away": "布伦特福德",
+          "number": "2043702",
+          "home": "曼彻斯特联",
+          "away": "诺丁汉森林",
           "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "main": "1-2",
-          "backup": "1-1",
-          "tail": "0-2",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:50:22.473Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043688",
-          "home": "普雷斯顿",
-          "away": "德比郡",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "main": "1-1",
-          "backup": "2-1",
-          "tail": "1-2",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:50:22.615Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043689",
-          "home": "斯托克城",
-          "away": "雷克斯汉姆",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "main": "2-1",
-          "backup": "1-1",
-          "tail": "1-2",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:50:22.821Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043690",
-          "home": "西汉姆联",
-          "away": "诺维奇",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "main": "2-1",
-          "backup": "1-1",
-          "tail": "2-0",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:50:22.955Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043691",
-          "home": "伍尔弗汉普顿",
-          "away": "斯旺西",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "main": "2-1",
-          "backup": "1-1",
-          "tail": "2-0",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:50:35.211Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043692",
-          "home": "加的夫城",
-          "away": "米尔沃尔",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "main": "2-1",
-          "backup": "1-1",
-          "tail": "3-1",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:50:35.295Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043693",
-          "home": "布莱克本",
-          "away": "伯明翰",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
+          "kickoff": "2026-12-27T16:30:00.000Z",
           "main": "1-1",
           "backup": "1-2",
           "tail": "2-1",
@@ -285,19 +121,19 @@
           "two_hit": null,
           "three_hit": null,
           "index": 0,
-          "frozen_at": "2026-12-26T04:50:35.382Z",
+          "frozen_at": "2026-12-27T04:21:39.135Z",
           "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
           "risk": "比赛存在随机性，比分仅供研究参考。"
         },
         {
-          "number": "2043694",
-          "home": "林肯城",
-          "away": "西布罗姆维奇",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
+          "number": "2043703",
+          "home": "水晶宫",
+          "away": "阿森纳",
+          "league": "英格兰超级联赛",
+          "kickoff": "2026-12-27T19:00:00.000Z",
           "main": "1-2",
           "backup": "1-1",
-          "tail": "2-1",
+          "tail": "0-2",
           "excluded": false,
           "quality_tier": "A",
           "missing_topics": [],
@@ -306,253 +142,102 @@
           "two_hit": null,
           "three_hit": null,
           "index": 0,
-          "frozen_at": "2026-12-26T04:50:35.463Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043695",
-          "home": "查尔顿",
-          "away": "南安普敦",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "main": "1-2",
-          "backup": "1-1",
-          "tail": "2-1",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": null,
-          "result_status": "hidden",
-          "two_hit": null,
-          "three_hit": null,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:51:25.923Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043696",
-          "home": "赫尔城",
-          "away": "利物浦",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T17:30:00.000Z",
-          "main": "1-2",
-          "backup": "1-1",
-          "tail": "2-1",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": "1-1",
-          "result_status": "settled",
-          "two_hit": true,
-          "three_hit": true,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:51:26.104Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043697",
-          "home": "纽卡斯尔联",
-          "away": "曼彻斯特城",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T20:00:00.000Z",
-          "main": "1-2",
-          "backup": "1-1",
-          "tail": "2-1",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": "1-2",
-          "result_status": "settled",
-          "two_hit": true,
-          "three_hit": true,
-          "index": 0,
-          "frozen_at": "2026-12-26T04:51:26.320Z",
+          "frozen_at": "2026-12-27T04:21:39.210Z",
           "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
           "risk": "比赛存在随机性，比分仅供研究参考。"
         }
       ],
       "selections": {
         "exact": [
+          0,
           1,
-          2,
-          4
+          2
         ],
         "research": [
-          1,
+          2,
           4,
-          6
+          5
         ]
       },
       "coverage_mode": "full",
-      "coverage_total": 17,
+      "coverage_total": 6,
       "day_roster": [
         {
-          "id": "2043681",
-          "home": "西悉尼漫步者",
-          "away": "纽卡斯尔喷气机",
+          "id": "2043698",
+          "home": "墨尔本城",
+          "away": "奥克兰FC",
           "league": "澳大利亚超级联赛",
-          "kickoff": "2026-12-26T08:40:00.000Z",
+          "kickoff": "2026-12-27T07:00:00.000Z",
           "status": "formal"
         },
         {
-          "id": "2043682",
-          "home": "阿斯顿维拉",
-          "away": "利兹联",
+          "id": "2043699",
+          "home": "阿德莱德联",
+          "away": "中央海岸水手",
+          "league": "澳大利亚超级联赛",
+          "kickoff": "2026-12-27T09:00:00.000Z",
+          "status": "formal"
+        },
+        {
+          "id": "2043700",
+          "home": "考文垂",
+          "away": "切尔西",
           "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T12:30:00.000Z",
+          "kickoff": "2026-12-27T14:00:00.000Z",
           "status": "formal"
         },
         {
-          "id": "2043683",
-          "home": "谢菲尔德联",
-          "away": "米德尔斯堡",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T12:30:00.000Z",
+          "id": "2043701",
+          "home": "圣克拉拉",
+          "away": "阿马多拉",
+          "league": "葡萄牙超级联赛",
+          "kickoff": "2026-12-27T15:30:00.000Z",
           "status": "formal"
         },
         {
-          "id": "2043684",
-          "home": "博尔顿",
-          "away": "伯恩利",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T12:30:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043685",
-          "home": "埃弗顿",
-          "away": "桑德兰",
+          "id": "2043702",
+          "home": "曼彻斯特联",
+          "away": "诺丁汉森林",
           "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
+          "kickoff": "2026-12-27T16:30:00.000Z",
           "status": "formal"
         },
         {
-          "id": "2043686",
-          "home": "托特纳姆热刺",
-          "away": "伯恩茅斯",
+          "id": "2043703",
+          "home": "水晶宫",
+          "away": "阿森纳",
           "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043687",
-          "home": "伊普斯维奇",
-          "away": "布伦特福德",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043688",
-          "home": "普雷斯顿",
-          "away": "德比郡",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043689",
-          "home": "斯托克城",
-          "away": "雷克斯汉姆",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043690",
-          "home": "西汉姆联",
-          "away": "诺维奇",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043691",
-          "home": "伍尔弗汉普顿",
-          "away": "斯旺西",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043692",
-          "home": "加的夫城",
-          "away": "米尔沃尔",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043693",
-          "home": "布莱克本",
-          "away": "伯明翰",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043694",
-          "home": "林肯城",
-          "away": "西布罗姆维奇",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043695",
-          "home": "查尔顿",
-          "away": "南安普敦",
-          "league": "英格兰冠军联赛",
-          "kickoff": "2026-12-26T15:00:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043696",
-          "home": "赫尔城",
-          "away": "利物浦",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T17:30:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043697",
-          "home": "纽卡斯尔联",
-          "away": "曼彻斯特城",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-26T20:00:00.000Z",
+          "kickoff": "2026-12-27T19:00:00.000Z",
           "status": "formal"
         }
       ],
       "reference_top3": {
-        "generated_at": "2026-12-26T04:51:26.404Z",
+        "generated_at": "2026-12-27T04:21:39.327Z",
         "policy": "formal_first_fallback_fill_v1",
         "rows": [
           {
-            "number": "2043682",
-            "type": "formal",
-            "main": "2-1",
-            "backup": "1-1",
-            "tail": "1-2",
-            "kickoff": "2026-12-26T12:30:00.000Z"
-          },
-          {
-            "number": "2043683",
+            "number": "2043700",
             "type": "formal",
             "main": "1-2",
             "backup": "1-1",
             "tail": "2-1",
-            "kickoff": "2026-12-26T12:30:00.000Z"
+            "kickoff": "2026-12-27T14:00:00.000Z"
           },
           {
-            "number": "2043684",
+            "number": "2043702",
             "type": "formal",
-            "main": "2-1",
+            "main": "1-1",
+            "backup": "1-2",
+            "tail": "2-1",
+            "kickoff": "2026-12-27T16:30:00.000Z"
+          },
+          {
+            "number": "2043703",
+            "type": "formal",
+            "main": "1-2",
             "backup": "1-1",
-            "tail": "1-2",
-            "kickoff": "2026-12-26T12:30:00.000Z"
+            "tail": "0-2",
+            "kickoff": "2026-12-27T19:00:00.000Z"
           }
         ]
       }
@@ -584,8 +269,8 @@
             "main": "2-1",
             "backup": "1-1",
             "tail": "1-2",
-            "state": "pending",
-            "actual": null
+            "state": "settled",
+            "actual": "2-0"
           },
           {
             "rank": 2,
@@ -597,8 +282,8 @@
             "main": "1-2",
             "backup": "1-1",
             "tail": "2-1",
-            "state": "pending",
-            "actual": null
+            "state": "settled",
+            "actual": "1-0"
           },
           {
             "rank": 3,
@@ -637,8 +322,8 @@
             "main": "2-1",
             "backup": "1-1",
             "tail": "1-2",
-            "state": "pending",
-            "actual": null
+            "state": "settled",
+            "actual": "2-0"
           },
           {
             "rank": 2,
@@ -675,30 +360,30 @@
         "to": "2026-12-26",
         "types": {
           "exact": {
-            "n": 9,
+            "n": 11,
             "exact": {
               "hits": 0,
-              "n": 9,
+              "n": 11,
               "percent": 0
             },
             "two": {
               "hits": 0,
-              "n": 9,
+              "n": 11,
               "percent": 0
             },
             "three": {
               "hits": 2,
-              "n": 9,
-              "percent": 22.22
+              "n": 11,
+              "percent": 18.18
             },
             "direction": {
-              "hits": 4,
-              "n": 9,
-              "percent": 44.44
+              "hits": 5,
+              "n": 11,
+              "percent": 45.45
             },
             "recommended_days": 4,
             "complete_days": 3,
-            "pending_legs": 3,
+            "pending_legs": 1,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
@@ -779,56 +464,56 @@
               },
               {
                 "date": "2026-12-26",
-                "n": 0,
+                "n": 2,
                 "exact": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 2,
+                  "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 2,
+                  "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 2,
+                  "percent": 0
                 },
                 "direction": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "hits": 1,
+                  "n": 2,
+                  "percent": 50
                 },
-                "pending": 3
+                "pending": 1
               }
             ]
           },
           "research": {
-            "n": 9,
+            "n": 10,
             "exact": {
               "hits": 1,
-              "n": 9,
-              "percent": 11.11
+              "n": 10,
+              "percent": 10
             },
             "two": {
               "hits": 1,
-              "n": 9,
-              "percent": 11.11
+              "n": 10,
+              "percent": 10
             },
             "three": {
               "hits": 3,
-              "n": 9,
-              "percent": 33.33
+              "n": 10,
+              "percent": 30
             },
             "direction": {
-              "hits": 4,
-              "n": 9,
-              "percent": 44.44
+              "hits": 5,
+              "n": 10,
+              "percent": 50
             },
             "recommended_days": 4,
             "complete_days": 3,
-            "pending_legs": 3,
+            "pending_legs": 2,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
@@ -909,28 +594,28 @@
               },
               {
                 "date": "2026-12-26",
-                "n": 0,
+                "n": 1,
                 "exact": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "direction": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "hits": 1,
+                  "n": 1,
+                  "percent": 100
                 },
-                "pending": 3
+                "pending": 2
               }
             ]
           }
@@ -941,30 +626,30 @@
         "to": "2026-12-26",
         "types": {
           "exact": {
-            "n": 72,
+            "n": 74,
             "exact": {
               "hits": 3,
-              "n": 72,
-              "percent": 4.17
+              "n": 74,
+              "percent": 4.05
             },
             "two": {
               "hits": 11,
-              "n": 72,
-              "percent": 15.28
+              "n": 74,
+              "percent": 14.86
             },
             "three": {
               "hits": 19,
-              "n": 72,
-              "percent": 26.39
+              "n": 74,
+              "percent": 25.68
             },
             "direction": {
-              "hits": 33,
-              "n": 72,
-              "percent": 45.83
+              "hits": 34,
+              "n": 74,
+              "percent": 45.95
             },
             "recommended_days": 25,
             "complete_days": 24,
-            "pending_legs": 3,
+            "pending_legs": 1,
             "unverifiable_days": 0,
             "combo_hits": 0,
             "series": [
@@ -1570,56 +1255,56 @@
               },
               {
                 "date": "2026-12-26",
-                "n": 0,
+                "n": 2,
                 "exact": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 2,
+                  "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 2,
+                  "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 2,
+                  "percent": 0
                 },
                 "direction": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "hits": 1,
+                  "n": 2,
+                  "percent": 50
                 },
-                "pending": 3
+                "pending": 1
               }
             ]
           },
           "research": {
-            "n": 72,
+            "n": 73,
             "exact": {
               "hits": 4,
-              "n": 72,
-              "percent": 5.56
+              "n": 73,
+              "percent": 5.48
             },
             "two": {
               "hits": 12,
-              "n": 72,
-              "percent": 16.67
+              "n": 73,
+              "percent": 16.44
             },
             "three": {
               "hits": 20,
-              "n": 72,
-              "percent": 27.78
+              "n": 73,
+              "percent": 27.4
             },
             "direction": {
-              "hits": 32,
-              "n": 72,
-              "percent": 44.44
+              "hits": 33,
+              "n": 73,
+              "percent": 45.21
             },
             "recommended_days": 25,
             "complete_days": 24,
-            "pending_legs": 3,
+            "pending_legs": 2,
             "unverifiable_days": 0,
             "combo_hits": 1,
             "series": [
@@ -2225,28 +1910,28 @@
               },
               {
                 "date": "2026-12-26",
-                "n": 0,
+                "n": 1,
                 "exact": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "two": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "three": {
                   "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "n": 1,
+                  "percent": 0
                 },
                 "direction": {
-                  "hits": 0,
-                  "n": 0,
-                  "percent": null
+                  "hits": 1,
+                  "n": 1,
+                  "percent": 100
                 },
-                "pending": 3
+                "pending": 2
               }
             ]
           }
