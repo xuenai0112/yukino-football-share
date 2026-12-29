@@ -1,11 +1,11 @@
 {
   "format": "yukino-public-v1",
-  "release_id": "fdb3e4aa-c916-47bb-b06b-88126e8440b3",
+  "release_id": "ca108047-55b1-4a4c-b251-e5f184591e4a",
   "audience": "public",
   "title": "雪乃的足球研究室",
-  "generated_at": "2026-12-29T12:32:57.465Z",
+  "generated_at": "2026-12-29T15:04:17.237Z",
   "include_results": true,
-  "revision": "fdb3e4aa-c916-47bb-b06b-88126e8440b3",
+  "revision": "ca108047-55b1-4a4c-b251-e5f184591e4a",
   "latest_date": "2026-12-29",
   "batches": [
     {
@@ -535,6 +535,34 @@
       }
     }
   ],
+  "official_top3": {
+    "business_date": "2026-12-29",
+    "list_version": "shadow-home-away-draw-v1",
+    "status": "locked",
+    "rows": [
+      {
+        "rank": 1,
+        "id": "2043755",
+        "home": "雷克斯汉姆",
+        "away": "布莱克本",
+        "kickoff": "2026-12-29T18:00:00.000Z"
+      },
+      {
+        "rank": 2,
+        "id": "2043759",
+        "home": "米德尔斯堡",
+        "away": "博尔顿",
+        "kickoff": "2026-12-29T19:45:00.000Z"
+      },
+      {
+        "rank": 3,
+        "id": "2043760",
+        "home": "诺维奇",
+        "away": "查尔顿",
+        "kickoff": "2026-12-29T19:45:00.000Z"
+      }
+    ]
+  },
   "top3_performance": {
     "format": "sealed-top3-performance-v1",
     "date": "2026-12-28",
