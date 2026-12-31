@@ -1,69 +1,25 @@
 {
   "format": "yukino-public-v1",
-  "release_id": "eba10758-7bb6-4336-9605-f7381d27211c",
+  "release_id": "f806ecc8-8851-42a3-bda1-23c5dca70af2",
   "audience": "public",
   "title": "雪乃的足球研究室",
-  "generated_at": "2026-12-31T02:03:20.214Z",
+  "generated_at": "2026-12-31T04:15:58.357Z",
   "include_results": true,
-  "revision": "eba10758-7bb6-4336-9605-f7381d27211c",
-  "latest_date": "2026-12-30",
+  "revision": "f806ecc8-8851-42a3-bda1-23c5dca70af2",
+  "latest_date": "2026-12-31",
   "batches": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "mode": "prematch",
       "model_version": "v4.51",
-      "frozen_at": "2026-12-30T04:19:56.986Z",
+      "frozen_at": "2026-12-31T04:15:08.949Z",
       "fixtures": [
         {
-          "number": "2043770",
-          "home": "布里斯班狮吼",
-          "away": "珀斯光荣",
+          "number": "2043779",
+          "home": "中央海岸水手",
+          "away": "墨尔本城",
           "league": "澳大利亚超级联赛",
-          "kickoff": "2026-12-30T08:40:00.000Z",
-          "main": "2-1",
-          "backup": "1-1",
-          "tail": "2-0",
-          "excluded": false,
-          "quality_tier": "B",
-          "missing_topics": [
-            "squad"
-          ],
-          "result": "1-3",
-          "result_status": "settled",
-          "two_hit": false,
-          "three_hit": false,
-          "index": 0,
-          "frozen_at": "2026-12-30T04:19:56.461Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "资料有限，缺项可能影响判断；请谨慎参考。"
-        },
-        {
-          "number": "2043771",
-          "home": "曼彻斯特联",
-          "away": "桑德兰",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
-          "main": "2-1",
-          "backup": "1-1",
-          "tail": "2-0",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": "2-0",
-          "result_status": "settled",
-          "two_hit": false,
-          "three_hit": true,
-          "index": 0,
-          "frozen_at": "2026-12-30T04:19:56.564Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043772",
-          "home": "考文垂",
-          "away": "布伦特福德",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
+          "kickoff": "2026-12-31T08:00:00.000Z",
           "main": "1-2",
           "backup": "1-1",
           "tail": "2-1",
@@ -72,293 +28,59 @@
           "missing_topics": [
             "squad"
           ],
-          "result": "1-3",
-          "result_status": "settled",
-          "two_hit": false,
-          "three_hit": false,
+          "result": null,
+          "result_status": "hidden",
+          "two_hit": null,
+          "three_hit": null,
           "index": 0,
-          "frozen_at": "2026-12-30T04:19:56.624Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "资料有限，缺项可能影响判断；请谨慎参考。"
-        },
-        {
-          "number": "2043773",
-          "home": "水晶宫",
-          "away": "伯恩茅斯",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
-          "main": "1-1",
-          "backup": "1-2",
-          "tail": "2-1",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": "0-2",
-          "result_status": "settled",
-          "two_hit": false,
-          "three_hit": false,
-          "index": 0,
-          "frozen_at": "2026-12-30T04:19:56.679Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043774",
-          "home": "纽卡斯尔联",
-          "away": "诺丁汉森林",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
-          "main": "2-1",
-          "backup": "1-1",
-          "tail": "2-0",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": "2-2",
-          "result_status": "settled",
-          "two_hit": false,
-          "three_hit": false,
-          "index": 0,
-          "frozen_at": "2026-12-30T04:19:56.737Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043775",
-          "home": "富勒姆",
-          "away": "阿森纳",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
-          "main": "0-1",
-          "backup": "1-1",
-          "tail": "1-2",
-          "excluded": false,
-          "quality_tier": "B",
-          "missing_topics": [
-            "squad"
-          ],
-          "result": "1-2",
-          "result_status": "settled",
-          "two_hit": false,
-          "three_hit": true,
-          "index": 0,
-          "frozen_at": "2026-12-30T04:19:56.798Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "资料有限，缺项可能影响判断；请谨慎参考。"
-        },
-        {
-          "number": "2043776",
-          "home": "阿斯顿维拉",
-          "away": "利物浦",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T20:15:00.000Z",
-          "main": "2-1",
-          "backup": "1-1",
-          "tail": "1-2",
-          "excluded": false,
-          "quality_tier": "B",
-          "missing_topics": [
-            "squad"
-          ],
-          "result": "2-5",
-          "result_status": "settled",
-          "two_hit": false,
-          "three_hit": false,
-          "index": 0,
-          "frozen_at": "2026-12-30T04:19:56.859Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "资料有限，缺项可能影响判断；请谨慎参考。"
-        },
-        {
-          "number": "2043777",
-          "home": "伊普斯维奇",
-          "away": "切尔西",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T20:15:00.000Z",
-          "main": "1-2",
-          "backup": "1-1",
-          "tail": "2-1",
-          "excluded": false,
-          "quality_tier": "A",
-          "missing_topics": [],
-          "result": "0-4",
-          "result_status": "settled",
-          "two_hit": false,
-          "three_hit": false,
-          "index": 0,
-          "frozen_at": "2026-12-30T04:19:56.920Z",
-          "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
-          "risk": "比赛存在随机性，比分仅供研究参考。"
-        },
-        {
-          "number": "2043778",
-          "home": "埃斯托里尔",
-          "away": "阿尔维卡",
-          "league": "葡萄牙超级联赛",
-          "kickoff": "2026-12-30T20:15:00.000Z",
-          "main": "1-1",
-          "backup": "1-2",
-          "tail": "2-1",
-          "excluded": false,
-          "quality_tier": "B",
-          "missing_topics": [
-            "squad"
-          ],
-          "result": "1-1",
-          "result_status": "settled",
-          "two_hit": true,
-          "three_hit": true,
-          "index": 0,
-          "frozen_at": "2026-12-30T04:19:56.986Z",
+          "frozen_at": "2026-12-31T04:15:08.949Z",
           "analysis": "主、备、冷比分是依据封存赛前资料形成的定性判断，不代表命中概率。",
           "risk": "资料有限，缺项可能影响判断；请谨慎参考。"
         }
       ],
       "selections": {
-        "exact": [
-          1,
-          3,
-          5
-        ],
-        "research": [
-          1,
-          3,
-          4
-        ]
+        "exact": [],
+        "research": []
       },
       "coverage_mode": "full",
-      "coverage_total": 9,
+      "coverage_total": 1,
       "day_roster": [
         {
-          "id": "2043770",
-          "home": "布里斯班狮吼",
-          "away": "珀斯光荣",
+          "id": "2043779",
+          "home": "中央海岸水手",
+          "away": "墨尔本城",
           "league": "澳大利亚超级联赛",
-          "kickoff": "2026-12-30T08:40:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043771",
-          "home": "曼彻斯特联",
-          "away": "桑德兰",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043772",
-          "home": "考文垂",
-          "away": "布伦特福德",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043773",
-          "home": "水晶宫",
-          "away": "伯恩茅斯",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043774",
-          "home": "纽卡斯尔联",
-          "away": "诺丁汉森林",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043775",
-          "home": "富勒姆",
-          "away": "阿森纳",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T19:30:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043776",
-          "home": "阿斯顿维拉",
-          "away": "利物浦",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T20:15:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043777",
-          "home": "伊普斯维奇",
-          "away": "切尔西",
-          "league": "英格兰超级联赛",
-          "kickoff": "2026-12-30T20:15:00.000Z",
-          "status": "formal"
-        },
-        {
-          "id": "2043778",
-          "home": "埃斯托里尔",
-          "away": "阿尔维卡",
-          "league": "葡萄牙超级联赛",
-          "kickoff": "2026-12-30T20:15:00.000Z",
+          "kickoff": "2026-12-31T08:00:00.000Z",
           "status": "formal"
         }
       ],
       "reference_top3": {
-        "generated_at": "2026-12-30T04:19:57.073Z",
+        "generated_at": "2026-12-31T04:15:09.020Z",
         "policy": "formal_first_fallback_fill_v1",
         "rows": [
           {
-            "number": "2043771",
+            "number": "2043779",
             "type": "formal",
-            "main": "2-1",
+            "main": "1-2",
             "backup": "1-1",
-            "tail": "2-0",
-            "kickoff": "2026-12-30T19:30:00.000Z"
-          },
-          {
-            "number": "2043773",
-            "type": "formal",
-            "main": "1-1",
-            "backup": "1-2",
             "tail": "2-1",
-            "kickoff": "2026-12-30T19:30:00.000Z"
-          },
-          {
-            "number": "2043774",
-            "type": "formal",
-            "main": "2-1",
-            "backup": "1-1",
-            "tail": "2-0",
-            "kickoff": "2026-12-30T19:30:00.000Z"
+            "kickoff": "2026-12-31T08:00:00.000Z"
           }
         ]
       }
     }
   ],
   "official_top3": {
-    "business_date": "2026-12-30",
+    "business_date": "2026-12-31",
     "list_version": "shadow-home-away-draw-v1",
-    "status": "locked",
+    "status": "absent",
     "rows": [
       {
         "rank": 1,
-        "id": "2043770",
-        "home": "布里斯班狮吼",
-        "away": "珀斯光荣",
-        "kickoff": "2026-12-30T08:40:00.000Z"
-      },
-      {
-        "rank": 2,
-        "id": "2043771",
-        "home": "曼彻斯特联",
-        "away": "桑德兰",
-        "kickoff": "2026-12-30T19:30:00.000Z"
-      },
-      {
-        "rank": 3,
-        "id": "2043774",
-        "home": "纽卡斯尔联",
-        "away": "诺丁汉森林",
-        "kickoff": "2026-12-30T19:30:00.000Z"
+        "id": "2043779",
+        "home": "中央海岸水手",
+        "away": "墨尔本城",
+        "kickoff": "2026-12-31T08:00:00.000Z"
       }
     ]
   },
